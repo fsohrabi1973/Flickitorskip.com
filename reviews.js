@@ -3,15 +3,173 @@
 // Posters come from the TMDB image CDN (image.tmdb.org). TMDB's terms ask for attribution somewhere on the site.
 
 var SITE = {
-  updated: 'November 13, 2026',
-  boxOfficeWeekend: 'Nov. 6-8'
+  updated: 'November 29, 2026',
+  boxOfficeWeekend: 'Nov. 20-22'
 };
 
 var MOVIES = [
   {
+    id: 'focker-in-law',
+    title: 'Focker In-Law',
+    status: 'Opens Wed., Nov. 25',
+    poster: 'https://image.tmdb.org/t/p/w500/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg',
+    tmdbId: 1400336,
+    director: 'John Hamburg',
+    cast: ['Robert De Niro', 'Ben Stiller', 'Ariana Grande', 'Owen Wilson', 'Teri Polo', 'Blythe Danner', 'Skyler Gisondo', 'Beanie Feldstein'],
+    studio: 'Universal Pictures',
+    mpaa: 'PG-13',
+    runtime: '1h 45m',
+    genres: ['Comedy'],
+    color: 'linear-gradient(135deg, #f5efe2 0%, #c8b48a 55%, #7a1f1f 100%)',
+    rating: 2.5,
+    headline: "Greg Focker is back on Long Island for Jack's 80th, and Ariana Grande is the best reason to show up.",
+    review: [
+      "I honestly didn't think we'd get another one of these. It's been a long time since the last trip to the Byrnes house, and the series wasn't exactly begging for a fourth round. But here's De Niro and Stiller again, with Owen Wilson, Teri Polo and Blythe Danner back in the fold, and a Thanksgiving release date that tells you exactly who it's for.",
+      "This time Greg is the one doing the suspecting. The whole family gathers for Jack's 80th birthday, and Greg's son Henry brings home a new girlfriend who happens to be a former FBI hostage negotiator. So now Greg gets to be the paranoid one, and Jack gets to watch.",
+      "Flipping the setup is a smart idea, and Ariana Grande is the real surprise. She's quick, she's funny, and she seems to understand that the trick in these movies is to play it straight while everyone around you loses their mind. Whenever she's sharing a scene with De Niro, the movie wakes up.",
+      "The trouble is that everything else feels like it's running on muscle memory. A lot of the jokes are close cousins of jokes from the first two films, and once you see where the plot's headed it pretty much goes there. It's not painful. It's just tired, and you can feel the franchise straining to find a reason to exist.",
+      "If you've got a houseful of relatives and you need something everyone can sit through, this'll do the job, and the audience scores say plenty of people are having a fine time. If you're looking for the spark the first one had, you won't find much of it here."
+    ],
+    bottomLine: "A tired reunion with one bright new face. Fine for a family outing, easy to skip otherwise.",
+    scores: { rt: '32%', metacritic: '40', cinemascore: 'B+', audience: '87%' },
+    boxOffice: 'Opened Nov. 25 ($23.7M so far)'
+  },
+  {
+    id: 'hexed',
+    title: 'Hexed',
+    status: 'Opens Wed., Nov. 25',
+    poster: 'https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg',
+    tmdbId: 1538497,
+    director: 'Jason Hand and Fawn Veerasunthorn',
+    cast: ['Hailee Steinfeld', 'Rashida Jones', 'Jodie Foster', 'Walton Goggins', 'Henry Winkler', 'Dan Stevens', 'Brett Gelman', 'Tracey Ullman'],
+    studio: 'Walt Disney Pictures',
+    mpaa: 'PG',
+    runtime: '1h 43m',
+    genres: ['Animation', 'Family', 'Fantasy'],
+    color: 'linear-gradient(135deg, #1a0b3d 0%, #5b2a86 55%, #e07a3f 100%)',
+    rating: 3,
+    headline: "Disney's new witch movie looks gorgeous and has a sweet mother-daughter story. It just doesn't feel all that new.",
+    review: [
+      "Disney Animation's Thanksgiving slot usually means something big and shiny for the whole family, and Hexed is exactly that. It's got a voice cast that's a lot better than it needs to be, with Hailee Steinfeld, Rashida Jones and Jodie Foster leading, and Walton Goggins and Henry Winkler filling in the corners.",
+      "Billie is a rebellious teenager who suddenly discovers she can do magic. Before she can make sense of that, she ends up in Hexe, a hidden realm of witches, and finds out her mom Alice is actually a princess there and her grandmother is the queen. Grandma isn't thrilled about the idea of anyone taking her crown.",
+      "The look is the selling point. Hexe is a fun, spooky, colorful place, and you can tell the animators had a blast building it. The part that really works, though, is Billie and her mom. Their relationship has more going on than the usual chosen-one stuff, and Rashida Jones gives Alice a lot of warmth. Goggins also gets to be a scene-stealer, which is never a bad thing.",
+      "Where it falls short is the story itself. Secret magical heritage, a hidden world, a power-hungry royal, a kid learning to trust herself. You've seen almost all of it before, sometimes from Disney. It's well made and it moves, but it never really surprises you, and it's missing that special flavor that makes a Disney movie stick around for years.",
+      "Kids are going to like it, and parents won't be suffering through it. It's an easy pick for a holiday matinee. Just don't go in expecting the studio's next classic."
+    ],
+    bottomLine: "Pretty, pleasant and a little familiar. A safe family matinee that won't stay with you long.",
+    scores: { rt: '66%', metacritic: '56', cinemascore: 'A-', audience: '89%' },
+    boxOffice: 'Opened Nov. 25'
+  },
+  {
+    id: 'club-kid',
+    title: 'Club Kid',
+    status: 'Opens wide Wed., Nov. 25',
+    poster: 'https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg',
+    tmdbId: 1585239,
+    director: 'Jordan Firstman',
+    cast: ['Jordan Firstman', 'Reggie Absolom', 'Cara Delevingne', 'Diego Calva', 'Kirby Howell-Baptiste', 'Colleen Camp'],
+    studio: 'A24',
+    mpaa: 'R',
+    runtime: '2h 6m',
+    genres: ['Comedy', 'Drama'],
+    color: 'linear-gradient(135deg, #1b0033 0%, #c2185b 50%, #ffb300 100%)',
+    rating: 4.5,
+    headline: "A New York party promoter suddenly has a kid on his doorstep, and it turns into one of the warmest movies of the year.",
+    review: [
+      "This one snuck up on a lot of people. Club Kid has been playing in a handful of theaters since early November, and the word of mouth was good enough that A24 pushed it out wide for Thanksgiving. Jordan Firstman wrote it, directed it and stars in it, and it's his first feature. You would not guess that.",
+      "Firstman plays a gay party promoter in New York whose whole life is the night. Then a son he didn't really know about, the result of a brief fling years ago, shows up at his door. Now the guy who lives for the next party has to figure out how to take care of a ten-year-old.",
+      "The setup sounds like a sitcom, and it knows that. What makes it special is how much it loves the people in it. The nightlife world gets shown with real affection, not as something the hero has to be rescued from, and the movie is very funny before it sneaks up and gets you in the chest. The relationship between the dad and his son is where all the heart is, and it's earned.",
+      "If I'm picking at it, it runs a little long, and the story follows a path you can see coming from pretty early on. That's kind of the point, though. It's an old formula, and the fun is in how fresh and specific it feels this time around.",
+      "Go see it. It's R, so leave the kids at home, but if you want something funny and tender while everyone else is lining up for the big franchise stuff, this is the one I'd point you toward."
+    ],
+    bottomLine: "Funny, big-hearted and full of life. A familiar story told like nobody's told it before.",
+    scores: { rt: '98%', metacritic: '81', audience: '97%' },
+    boxOffice: '$3.4M total before going wide (#12 for Nov. 20-22)'
+  },
+  {
+    id: 'hershey',
+    title: 'Hershey',
+    status: 'Opens Wed., Nov. 25',
+    poster: 'https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg',
+    tmdbId: 1461490,
+    director: 'Mark Waters',
+    cast: ['Finn Wittrock', 'Alexandra Daddario', 'David Costabile', 'Richard Kind', 'Alan Ruck', 'Heléne Yorke'],
+    studio: 'Angel Studios',
+    mpaa: 'PG',
+    runtime: '1h 48m',
+    genres: ['Drama', 'Biography', 'Romance'],
+    color: 'linear-gradient(135deg, #2b1608 0%, #5c3317 55%, #b9a58a 100%)',
+    rating: 2,
+    headline: "The story of the man behind the chocolate bar, told so politely it plays like it came out of the company's PR office.",
+    review: [
+      "There's a genuinely good movie hiding somewhere in the Milton Hershey story. A guy goes broke more than once, keeps at it, builds a candy empire and a whole town, then pours his fortune into helping kids who have nothing. Mark Waters directs, Finn Wittrock plays Milton and Alexandra Daddario plays his wife Kitty.",
+      "The film follows Milton from his failures to the company that made him famous, with his marriage to Kitty at the center. When she gets sick, the two of them start thinking about what all that money is actually for.",
+      "Wittrock and Daddario are likable together, and the love story is the part that comes closest to working. It's a handsome-looking period piece, and it's clean enough that you could take your grandmother and your grade schooler to the same showing without a single awkward moment.",
+      "The problem is that it's scrubbed so clean that nothing has any edge. Every scene seems built to make the Hershey name look good, and you start to feel like you're watching a very long, very nice commercial. A real life has conflict and mess in it. This one has almost none, so there's not much to hold onto.",
+      "Audiences who just want something wholesome and upbeat for the holiday seem to be enjoying it, and I get that. But if you want a biopic with any real bite, this one's all wrapper."
+    ],
+    bottomLine: "Sweet, harmless and hollow. A nice-looking ad for a candy bar more than a real movie.",
+    scores: { rt: '17%', metacritic: '35', cinemascore: 'A', audience: '92%' },
+    boxOffice: 'Opened Nov. 25 ($4.5M so far)'
+  },
+  {
+    id: 'the-hunger-games-sunrise-on-the-reaping',
+    title: 'The Hunger Games: Sunrise on the Reaping',
+    status: '#1 at the box office',
+    poster: 'https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg',
+    tmdbId: 1300968,
+    director: 'Francis Lawrence',
+    cast: ['Joseph Zada', 'Jesse Plemons', 'Ralph Fiennes', 'Glenn Close', 'Kieran Culkin', 'Elle Fanning', 'Mckenna Grace', 'Maya Hawke'],
+    studio: 'Lionsgate',
+    mpaa: 'PG-13',
+    runtime: '2h 38m',
+    genres: ['Action', 'Adventure', 'Sci-Fi'],
+    color: 'linear-gradient(135deg, #0d1b2a 0%, #6a4c93 50%, #f4a259 100%)',
+    rating: 3.5,
+    headline: "Young Haymitch gets his own Hunger Games, and it's a stronger prequel than the last one, even if it doesn't feel essential.",
+    review: [
+      "Panem is back, and it brought a huge crowd with it. This made more on its opening weekend than everything else in the top ten combined. Francis Lawrence is directing again, and the cast is loaded: Ralph Fiennes as President Snow, Jesse Plemons, Glenn Close, Kieran Culkin, Elle Fanning and Maya Hawke, all orbiting a mostly unknown lead in Joseph Zada.",
+      "It's set 24 years before Katniss ever volunteered. Haymitch Abernathy, the drunk mentor from the original movies, is just a kid from District 12 when his name gets pulled for the 50th Games. That year is a Quarter Quell, which means twice as many tributes get sent in.",
+      "Zada is the big reason to go. He gives Haymitch the cocky charm you'd expect and then lets you see the kid underneath it, and if you know where this character ends up, that hits hard. The movie also does a good job of being a big, tense survival story and a pointed look at how a government turns cruelty into TV, which is what the series has always done best when it's on.",
+      "It's long, though. At over two and a half hours, there are stretches where it wanders, and it can't escape the prequel problem. You already know who lives and how Haymitch ends up, so a lot of it feels like filling in a story you've already been told rather than something that had to be told.",
+      "If you're a fan, you're going and you'll probably have a great time. If the last prequel left you cold, this one's better. Just get a good seat and go easy on the soda."
+    ],
+    bottomLine: "A strong lead and real tension in a prequel that's more satisfying than necessary. Fans will eat it up.",
+    scores: { rt: '68%', metacritic: '55', cinemascore: 'A-', audience: '94%' },
+    boxOffice: '$119.3M opening weekend',
+    archived: false
+  },
+  {
+    id: 'i-play-rocky',
+    title: 'I Play Rocky',
+    status: '#2 at the box office',
+    poster: 'https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg',
+    tmdbId: 1286656,
+    director: 'Peter Farrelly',
+    cast: ['Anthony Ippolito', 'AnnaSophia Robb', 'Toby Kebbell', 'P.J. Byrne', 'Jay Duplass', 'Matt Dillon', 'Stephan James', 'Tracy Letts'],
+    studio: 'Amazon MGM Studios',
+    mpaa: 'PG-13',
+    runtime: '2h 8m',
+    genres: ['Drama', 'Biography'],
+    color: 'linear-gradient(135deg, #111111 0%, #3a3a3a 50%, #c8102e 100%)',
+    rating: 4,
+    headline: "An underdog movie about the making of the ultimate underdog movie, and it's very hard not to root for.",
+    review: [
+      "Everybody knows Rocky. Fewer people know how close it came to not happening, or at least not happening with Sylvester Stallone in it. Peter Farrelly, who went from gross-out comedies to Green Book, takes that story and turns it into a crowd-pleaser, and audiences are clearly eating it up. It went wide last weekend and jumped all the way to number two.",
+      "Anthony Ippolito plays a young, broke Stallone who's written a script about a small-time boxer and has studios interested in buying it. The catch is that he won't sell unless he gets to play the lead, and nobody with money wants an unknown in the part.",
+      "Ippolito is terrific. He nails the voice and the swagger without it turning into an impression, and he makes you understand why this guy refused to back down when backing down would've been the sensible thing to do. Farrelly knows exactly what kind of movie he's making, and it's built to send you out of the theater wanting to run up some stairs.",
+      "If there's a knock on it, it's that it's pretty sentimental and pretty tidy. Real Hollywood is messier than this, and the film leans on the legend more than it digs into the man. It's also hard for a movie about Rocky to land the way Rocky did, and it doesn't quite.",
+      "Who cares, honestly. It's a big-hearted, feel-good story with a star-making performance in the middle of it. If you love the original, or you just like seeing somebody bet everything on themselves and win, go."
+    ],
+    bottomLine: "Corny in the best way and carried by a terrific lead. You'll walk out wanting to punch a side of beef.",
+    scores: { rt: '90%', metacritic: '68', cinemascore: 'A+', audience: '98%' },
+    boxOffice: '$10.4M total after 3 weeks ($9.3M in its first wide weekend)',
+    archived: false
+  },
+  {
     id: 'ebenezer',
     title: 'Ebenezer',
-    status: 'Opens Fri., Nov. 13',
+    status: '#3 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg',
     tmdbId: 1567605,
     director: 'Ti West',
@@ -31,13 +189,14 @@ var MOVIES = [
       "If you're a Ti West fan or you're dying to see Depp go full eccentric again, go. If you just want a Christmas Carol that'll make you a little misty, the old ones are still sitting right there."
     ],
     bottomLine: "A moody, oddball Scrooge with great ghosts and a shaky heart. Fun to look at, harder to love.",
-    scores: { rt: '51%', metacritic: '46' },
-    boxOffice: 'Opens Nov. 13 ($1.5M from Thursday previews)'
+    scores: { rt: '55%', metacritic: '46', cinemascore: 'A-' },
+    boxOffice: '$32.6M total after 2 weeks',
+    archived: false
   },
   {
     id: 'how-to-rob-a-bank',
     title: 'How to Rob a Bank',
-    status: 'Opens Fri., Nov. 13',
+    status: '#11 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg',
     tmdbId: 1437511,
     director: 'David Leitch',
@@ -58,12 +217,13 @@ var MOVIES = [
     ],
     bottomLine: "Stylish and well cast, but the online-heist gimmick wears out its welcome way before the two-hour mark.",
     scores: { rt: '31%', metacritic: '47' },
-    boxOffice: 'Opens Nov. 13 ($900K so far)'
+    boxOffice: '$8.8M total after 2 weeks',
+    archived: true
   },
   {
     id: 'victorian-psycho',
     title: 'Victorian Psycho',
-    status: 'Opens Fri., Nov. 13',
+    status: '#26 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg',
     tmdbId: 1379486,
     director: 'Zachary Wigon',
@@ -84,12 +244,13 @@ var MOVIES = [
     ],
     bottomLine: "A wicked, blood-soaked period romp with Maika Monroe at full tilt. Not deep, just really fun.",
     scores: { rt: '74%', metacritic: '52' },
-    boxOffice: 'Opens Nov. 13'
+    boxOffice: '$1.6M total after 2 weeks',
+    archived: true
   },
   {
     id: 'ghost-soldier',
     title: 'Ghost Soldier',
-    status: 'Opens Wed., Nov. 11',
+    status: '#8 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg',
     tmdbId: 1562642,
     director: 'William Eubank',
@@ -109,13 +270,14 @@ var MOVIES = [
       "If you love old-school, one-man-army action movies and you want something short and simple, you'll probably have a good time, and the audience scores say a lot of people are. Everybody else can wait for streaming."
     ],
     bottomLine: "A short, earnest, by-the-numbers action movie that its target audience is going to like a lot more than critics did.",
-    scores: { rt: '38%', metacritic: '41', audience: '90%' },
-    boxOffice: 'Opened Nov. 11 ($3.1M so far)'
+    scores: { rt: '42%', metacritic: '41', audience: '90%' },
+    boxOffice: '$12.5M total after 2 weeks',
+    archived: false
   },
   {
     id: 'the-cat-in-the-hat',
     title: 'The Cat in the Hat',
-    status: '#2 at the box office',
+    status: '#4 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg',
     tmdbId: 1117898,
     director: 'Erica Rivinoja and Alessandro Carloni',
@@ -136,13 +298,13 @@ var MOVIES = [
     ],
     bottomLine: "A fun, frantic family outing that's better than you feared, just way busier than it needs to be.",
     scores: { rt: '49%', metacritic: '46', cinemascore: 'A', audience: '88%' },
-    boxOffice: '$20.0M opening weekend',
+    boxOffice: '$47.0M total after 3 weeks',
     archived: false
   },
   {
     id: 'drummer-boy',
     title: 'Drummer Boy',
-    status: '#3 at the box office',
+    status: '#13 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg',
     tmdbId: 1697911,
     director: 'Ben Smallbone and Joel David Smallbone',
@@ -163,13 +325,13 @@ var MOVIES = [
     ],
     bottomLine: "Big-hearted and ambitious, but sappier and longer than it needs to be.",
     scores: { rt: '67%', cinemascore: 'A', audience: '93%' },
-    boxOffice: '$9.4M opening weekend',
-    archived: false
+    boxOffice: '$18.9M total after 3 weeks',
+    archived: true
   },
   {
     id: 'jimmy',
     title: 'Jimmy',
-    status: '#12 at the box office',
+    status: '#18 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg',
     tmdbId: 1241478,
     director: 'Aaron Burns',
@@ -190,13 +352,13 @@ var MOVIES = [
     ],
     bottomLine: "A good lead performance in a safe, sentimental biopic that only really comes alive in the war scenes.",
     scores: { rt: '59%', metacritic: '45', audience: '95%' },
-    boxOffice: '$2.1M opening weekend',
-    archived: false
+    boxOffice: '$5.1M total after 3 weeks',
+    archived: true
   },
   {
     id: 'godzilla-minus-zero',
     title: 'Godzilla Minus Zero',
-    status: '#1 at the box office',
+    status: '#5 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg',
     tmdbId: 1381071,
     director: 'Takashi Yamazaki',
@@ -217,13 +379,13 @@ var MOVIES = [
     ],
     bottomLine: "A huge, scary, heartfelt monster movie that only slips a little in the home stretch.",
     scores: { rt: '91%', metacritic: '74', cinemascore: 'A', audience: '96%' },
-    boxOffice: '$30.6M opening weekend',
+    boxOffice: '$54.7M total after 3 weeks',
     archived: false
   },
   {
     id: 'wild-horse-nine',
     title: 'Wild Horse Nine',
-    status: '#8 at the box office',
+    status: '#7 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg',
     tmdbId: 891621,
     director: 'Martin McDonagh',
@@ -243,14 +405,14 @@ var MOVIES = [
       "If you like your comedy black and your actors at full strength, go see it. It's the kind of grown-up movie that's getting harder to find in theaters."
     ],
     bottomLine: "Sharp, nasty and sad in the way only McDonagh does it, with Malkovich at his best.",
-    scores: { rt: '94%', metacritic: '78', audience: '92%' },
-    boxOffice: '$5.9M opening weekend (1,100 theaters)',
+    scores: { rt: '93%', metacritic: '77', audience: '92%' },
+    boxOffice: '$17.9M total after 3 weeks',
     archived: false
   },
   {
     id: 'ramayana-rise-of-a-legend',
     title: 'Ramayana: Rise of a Legend',
-    status: '#4 at the box office',
+    status: '#9 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/cK6xaYrb498y2rmMRSZmRKaCXKL.jpg',
     tmdbId: 656908,
     director: 'Nitesh Tiwari',
@@ -270,14 +432,14 @@ var MOVIES = [
       "If this story is part of your life or you just want a big-screen feast for the eyes, it's worth a look. If you need the people to feel as big as the palaces, you might want to wait for part two and see if it gets there."
     ],
     bottomLine: "Gorgeous and huge, but long and strangely cold for a story this full of feeling.",
-    scores: { rt: '76%', metacritic: '58', audience: '93%' },
-    boxOffice: '$8.9M opening weekend ($12.4M first-week total)',
+    scores: { rt: '78%', metacritic: '58', audience: '93%' },
+    boxOffice: '$28.5M total after 3 weeks',
     archived: false
   },
   {
     id: 'the-only-living-pickpocket-in-new-york',
     title: 'The Only Living Pickpocket in New York',
-    status: '#19 at the box office',
+    status: '#24 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg',
     tmdbId: 1458099,
     director: 'Noah Segan',
@@ -298,13 +460,13 @@ var MOVIES = [
     ],
     bottomLine: "A quiet, perfectly built little crime movie with Turturro doing some of the best work of his career.",
     scores: { rt: '97%', metacritic: '82', audience: '86%' },
-    boxOffice: '$3.9M total after 4 weeks',
+    boxOffice: '$5.0M total after 6 weeks',
     archived: true
   },
   {
     id: 'wildwood',
     title: 'Wildwood',
-    status: '#6 at the box office',
+    status: '#10 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg',
     tmdbId: 791523,
     director: 'Travis Knight',
@@ -324,14 +486,14 @@ var MOVIES = [
       "For older kids, teens and any adult who loves animation, this is the one to see on the biggest screen you can find. Movies made like this don't come along very often."
     ],
     bottomLine: "A handmade fantasy epic that's a little long and absolutely worth it.",
-    scores: { rt: '99%', metacritic: '88', cinemascore: 'A', audience: '97%' },
-    boxOffice: '$40.1M total after 3 weeks',
+    scores: { rt: '97%', metacritic: '87', cinemascore: 'A', audience: '97%' },
+    boxOffice: '$52.2M total after 5 weeks',
     archived: false
   },
   {
     id: 'wicker',
     title: 'Wicker',
-    status: '#10 at the box office',
+    status: '#16 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg',
     tmdbId: 1195803,
     director: 'Alex Huston Fischer and Eleanor Wilson',
@@ -352,13 +514,13 @@ var MOVIES = [
     ],
     bottomLine: "A sweet, funny, genuinely odd fairy tale for grown-ups, carried by Olivia Colman.",
     scores: { rt: '94%', metacritic: '70', audience: '92%' },
-    boxOffice: '$19.9M total after 3 weeks',
-    archived: false
+    boxOffice: '$24.4M total after 5 weeks',
+    archived: true
   },
   {
     id: 'clayface',
     title: 'Clayface',
-    status: '#7 at the box office',
+    status: '#14 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg',
     tmdbId: 1400940,
     director: 'James Watkins',
@@ -379,8 +541,8 @@ var MOVIES = [
     ],
     bottomLine: "A messy but bold DC horror movie with a strong lead and gloriously gross effects.",
     scores: { rt: '77%', metacritic: '59', cinemascore: 'A-', audience: '94%' },
-    boxOffice: '$56.7M total after 3 weeks',
-    archived: false
+    boxOffice: '$66.2M total after 5 weeks',
+    archived: true
   },
   {
     id: 'a-talent-for-murder',
@@ -439,7 +601,7 @@ var MOVIES = [
   {
     id: 'street-fighter',
     title: 'Street Fighter',
-    status: '#11 at the box office',
+    status: '#22 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/pwUb3gdkSrlyMZWs0MFOQg3N5s7.jpg',
     tmdbId: 1153576,
     director: 'Kitao Sakurai',
@@ -460,13 +622,13 @@ var MOVIES = [
     ],
     bottomLine: "Great fights stuck in a movie that doesn't know what to do between rounds.",
     scores: { rt: '41%', metacritic: '43', cinemascore: 'B-', audience: '78%' },
-    boxOffice: '$57.4M total after 4 weeks',
-    archived: false
+    boxOffice: '$59.4M total after 6 weeks',
+    archived: true
   },
   {
     id: 'you-can-see-everything',
     title: 'You Can See Everything',
-    status: '#5 at the box office',
+    status: '#6 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg',
     tmdbId: 1765072,
     director: 'Nathan Fielder and Lance Oppenheim',
@@ -486,8 +648,8 @@ var MOVIES = [
       "Go anyway. This is one of the most talked-about movies of the year for good reason, and it's the kind you'll want to argue about on the drive home. Just eat first."
     ],
     bottomLine: 'A weird, gripping portrait that leaves you arguing with yourself about who you just spent three hours with.',
-    scores: { rt: '96%', metacritic: '97', audience: '96%' },
-    boxOffice: '$79.4M total after 4 weeks',
+    scores: { rt: '97%', metacritic: '97', audience: '96%' },
+    boxOffice: '$93.5M total after 6 weeks',
     archived: false
   },
   {
@@ -574,7 +736,7 @@ var MOVIES = [
   {
     id: 'other-mommy',
     title: 'Other Mommy',
-    status: '#13 at the box office',
+    status: '#21 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg',
     tmdbId: 1400837,
     director: 'Rob Savage',
@@ -595,8 +757,8 @@ var MOVIES = [
     ],
     bottomLine: "A killer premise and a fearless lead, buried under a movie that can't keep a straight face.",
     scores: { rt: '19%', metacritic: '38', cinemascore: 'D+', audience: '48%' },
-    boxOffice: '$58.3M total after 5 weeks',
-    archived: false
+    boxOffice: '$59.9M total after 7 weeks',
+    archived: true
   },
   {
     id: 'the-social-reckoning',
@@ -709,7 +871,7 @@ var MOVIES = [
   {
     id: 'resident-evil',
     title: 'Resident Evil',
-    status: '#16 at the box office',
+    status: '#29 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/i7UyjfPio0VFHB9rBUZSFyhOoM8.jpg',
     tmdbId: 1423191,
     director: 'Zach Cregger',
@@ -730,8 +892,8 @@ var MOVIES = [
     ],
     bottomLine: "Fast, gross and a total blast. Grab some friends and see it loud.",
     scores: { rt: '96%', metacritic: '79', cinemascore: 'B+', audience: '90%' },
-    boxOffice: '$159.7M total after 8 weeks',
-    archived: false
+    boxOffice: '$160.9M total after 10 weeks',
+    archived: true
   },
   {
     id: 'primetime',
@@ -790,7 +952,7 @@ var MOVIES = [
   {
     id: 'heart-of-the-beast',
     title: 'Heart of the Beast',
-    status: '#17 at the box office',
+    status: '#25 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/1ApfSA8JTqeha3GTFEY8syV4auq.jpg',
     tmdbId: 1263337,
     director: 'David Ayer',
@@ -810,8 +972,8 @@ var MOVIES = [
     ],
     bottomLine: "A little far-fetched, a lot heartfelt. Dog people, this is your weekend.",
     scores: { rt: '84%', metacritic: '66', cinemascore: 'A-', audience: '95%' },
-    boxOffice: '$67.2M total after 7 weeks',
-    archived: false
+    boxOffice: '$68.6M total after 9 weeks',
+    archived: true
   },
   {
     id: 'practical-magic-2',
