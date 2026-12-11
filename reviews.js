@@ -3,15 +3,196 @@
 // Posters come from the TMDB image CDN (image.tmdb.org). TMDB's terms ask for attribution somewhere on the site.
 
 var SITE = {
-  updated: 'December 4, 2026',
-  boxOfficeWeekend: 'Nov. 27-29'
+  updated: 'December 11, 2026',
+  boxOfficeWeekend: 'Dec. 4-6'
 };
 
 var MOVIES = [
   {
+    id: 'project-hail-mary',
+    title: 'Project Hail Mary',
+    status: 'Opens Fri., Dec. 11',
+    poster: 'https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg',
+    tmdbId: 687163,
+    director: 'Phil Lord and Christopher Miller',
+    cast: ['Ryan Gosling', 'Sandra Hüller', 'James Ortiz', 'Lionel Boyce', 'Ken Leung', 'Milana Vayntrub'],
+    studio: 'Amazon MGM Studios',
+    mpaa: 'PG-13',
+    runtime: '2h 36m',
+    genres: ['Sci-Fi', 'Adventure'],
+    color: 'linear-gradient(135deg, #0a1a2f 0%, #1f4e79 50%, #f2a541 100%)',
+    rating: 4.5,
+    headline: "Ryan Gosling wakes up alone on a spaceship with no memory, and it's one of the most purely enjoyable movies of the year. Now it's back on the big screen.",
+    review: [
+      "This one came out back in March, made a pile of money and turned into one of those movies people kept recommending to each other. Now it's back in theaters for the holidays, including IMAX and a handful of 70mm screens. If you missed it the first time or only caught it at home, this is your second shot.",
+      "Gosling plays Ryland Grace, a middle school science teacher who wakes up from a coma on a spacecraft light-years from Earth. He doesn't remember who he is or why he's there, and his crewmates didn't make it. Bit by bit he pieces together that the sun is dying and he's supposed to be the one who fixes it. That's all I'll say, because the less you know going in the better.",
+      "Phil Lord and Christopher Miller are a great fit for this. They know how to be funny without undercutting the stakes, and Gosling is at his most likable, a nerdy, panicky guy who's in way over his head and talks himself through it. The science-nerd problem solving is weirdly thrilling, and there's a real warmth at the center of it that I didn't expect from a space movie.",
+      "It's long at over two and a half hours, and the flashbacks back on Earth aren't as gripping as the stuff in space. The tone also swings between goofy and very sincere, which won't land for everybody. Those are small complaints next to how much it gets right.",
+      "This is an easy one to recommend to almost anybody, from teenagers up to your parents. If you can get to an IMAX screen, go for it. It's worth seeing big."
+    ],
+    bottomLine: "Smart, funny and big-hearted sci-fi, and the re-release is the best way to see it.",
+    scores: { rt: '95%', audience: '95%' },
+    boxOffice: '$344.1M domestic in its original run. Re-release opens Dec. 11'
+  },
+  {
+    id: 'elsinore',
+    title: 'Elsinore',
+    status: '#15 at the box office',
+    poster: 'https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg',
+    tmdbId: 1599230,
+    director: 'Simon Stone',
+    cast: ['Andrew Scott', 'Olivia Colman', 'Billie Piper', 'Johnny Flynn', 'Luke Thompson', 'Joe Locke', 'Juliet Stevenson', 'Peter Mullan'],
+    studio: 'Focus Features',
+    mpaa: 'R',
+    runtime: '1h 51m',
+    genres: ['Biography', 'Drama'],
+    color: 'linear-gradient(135deg, #1c1c2b 0%, #5a2a3a 55%, #c9a66b 100%)',
+    rating: 4,
+    headline: "Andrew Scott plays a dying actor determined to get one last Hamlet right, and it sounds like the performance of his career.",
+    review: [
+      "Elsinore has been playing in a few theaters since November and goes wider this weekend. It's the true story of Ian Charleson, the Scottish actor most people know from Chariots of Fire, and the last stretch of his life in 1989.",
+      "Charleson was sick with AIDS and keeping it quiet when the National Theatre in London suddenly needed a new Hamlet. It was the part he'd always wanted another crack at, so he took it, knowing he probably didn't have long. Andrew Scott plays him, Olivia Colman is his doctor, and Billie Piper, Johnny Flynn and Joe Locke are in the supporting cast.",
+      "Everything I've read about this comes back to Scott. He's always been great at playing charm and sadness at the same time, and this sounds like the part that lets him do all of it. It's also apparently funnier than you'd guess, with a lot of backstage wit before things get heavy. Colman can make anything better, and she's a smart choice opposite him.",
+      "Fair warning, it's a tearjerker, and the ending reportedly leans hard on music and montage to make sure you cry. If you don't like being steered like that, it might bug you. It's also a quiet, talky drama, so don't go in expecting a big plot.",
+      "If you love actors, theater, or just a great performance, I'd make time for this. Bring tissues. It's R, mostly for nudity and language."
+    ],
+    bottomLine: "A moving true story with a lead performance that's getting a lot of awards talk, and for good reason.",
+    scores: { rt: '85%', metacritic: '75', audience: '94%' },
+    boxOffice: '$2.1M total after 3 weeks (expands wide Dec. 11)'
+  },
+  {
+    id: 'the-debut',
+    title: 'The Debut',
+    status: 'Opens Fri., Dec. 11',
+    poster: 'https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg',
+    tmdbId: 1391239,
+    director: 'Jesse Eisenberg',
+    cast: ['Julianne Moore', 'Paul Giamatti', 'Halle Bailey', 'Colton Ryan', 'Jesse Eisenberg', 'Bonnie Milligan', 'Bernadette Peters'],
+    studio: 'A24',
+    mpaa: 'R',
+    runtime: '1h 45m',
+    genres: ['Comedy', 'Drama', 'Musical'],
+    color: 'linear-gradient(135deg, #2a0f2e 0%, #a3385a 55%, #ffd166 100%)',
+    rating: 4,
+    headline: "Julianne Moore as a shy housewife who gets cast in a community-theater musical and takes it way, way too seriously. I'm in.",
+    review: [
+      "Jesse Eisenberg directed A Real Pain, the one about the two cousins in Poland, and it was really good. Now he's made a comedy about community theater, which is a world anyone who's ever done a school play will recognize instantly. It opens in select theaters this weekend and goes nationwide on Christmas Eve.",
+      "Julianne Moore plays Mona, a quiet New Jersey housewife who lands a supporting part in a local production of a musical called Nosy Neighbors. The director, played by Paul Giamatti, is intense and a little mysterious, and under his influence Mona starts disappearing into the role in ways that aren't good for her or anyone around her.",
+      "Moore and Giamatti together is just a great pairing, and both of them sound like they're having a blast. The movie pokes fun at how seriously people take a small-town show, but it also seems to genuinely love why they do it. Bernadette Peters turning up as a famous stage actress is a nice bonus.",
+      "This is a pretty specific kind of comedy. It's dry and awkward, and the humor comes from people being uncomfortable, so if that's not your thing it could wear on you. It's also R, mostly for language, so not one for the theater-kid nieces and nephews.",
+      "If you've ever done theater, or you just love Moore, put this on your list. It might be easier to catch once it goes wide on the 24th."
+    ],
+    bottomLine: "A sharp, funny little movie about stage fever with two great actors at the top of their game.",
+    scores: { rt: '90%', metacritic: '79' },
+    boxOffice: 'Opens Dec. 11 in select theaters, nationwide Dec. 24'
+  },
+  {
+    id: 'george-michael-the-faith-tour',
+    title: 'George Michael: The Faith Tour',
+    status: 'Opens Fri., Dec. 11',
+    poster: 'https://image.tmdb.org/t/p/w500/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg',
+    tmdbId: 1649403,
+    director: 'Andy Morahan and David Austin',
+    cast: ['George Michael'],
+    studio: 'Bleecker Street',
+    mpaa: 'Not Rated',
+    runtime: '1h 53m',
+    genres: ['Documentary', 'Music'],
+    color: 'linear-gradient(135deg, #0d0d0d 0%, #3a3a3a 50%, #c0c0c0 100%)',
+    rating: 4,
+    headline: "George Michael at 24, at the height of Faith, filmed in Paris in 1988 and never shown until now.",
+    review: [
+      "This one is for the fans, and if you're one, you probably already know about it. It's a concert film from the Faith Tour, shot over two nights in Paris in 1988 and sitting in a vault ever since. It's been out in the UK since November and opens here this weekend.",
+      "There's no real story to set up. It's the show, start to finish, with George Michael right at the moment he went from Wham! guy to solo superstar. Before the concert there's a short film with photos and an interview recording that hadn't been heard before.",
+      "What everybody keeps saying is that his voice never slips, even while he's dancing and running all over the stage. It was shot on 35mm with a bunch of cameras, so it should look a lot better than the grainy footage most of us have seen from that era. Hearing that catalog on a big theater sound system sounds like a pretty great night.",
+      "If you aren't already a fan, there isn't much here to win you over, since it's a concert and nothing else. And it's bittersweet. It's hard to watch someone this young and this talented without thinking about how soon he was gone.",
+      "If Faith was on your cassette player back in the day, go, and bring whoever you used to sing along with."
+    ],
+    bottomLine: "A gorgeous time capsule of a pop star at his peak. Fans should see it on a big screen.",
+    scores: { rt: '100%' },
+    boxOffice: 'Opens Dec. 11'
+  },
+  {
+    id: 'november-1963',
+    title: 'November 1963',
+    status: '#16 at the box office',
+    poster: 'https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg',
+    tmdbId: 1287520,
+    director: 'Roland Joffé',
+    cast: ['John Travolta', 'Robert Carlyle', 'Dermot Mulroney', 'Jefferson White', 'Mandy Patinkin'],
+    studio: 'Ketchup Entertainment',
+    mpaa: 'R',
+    runtime: '2h',
+    genres: ['Crime', 'Drama', 'History'],
+    color: 'linear-gradient(135deg, #1a1a1a 0%, #4a3b2a 55%, #a08c6a 100%)',
+    rating: 2,
+    headline: "John Travolta in a mob take on the JFK assassination. The cast is solid. The movie, from what I'm hearing, isn't.",
+    review: [
+      "Every few years somebody makes another movie about who really killed Kennedy, and this one goes all in on the mob theory. It's directed by Roland Joffé, who made The Killing Fields way back when, and it's written by the nephew of Chicago crime boss Sam Giancana, who says he heard the story from his own family.",
+      "It covers the two days around the assassination from the Chicago Outfit's side. John Travolta plays mobster Johnny Roselli, Robert Carlyle is Jack Ruby, Mandy Patinkin plays Tony Accardo, and Jefferson White is Lee Harvey Oswald.",
+      "Travolta is the bright spot. He apparently plays it restrained instead of hammy, which is the right call, and the period look gets some credit too. With a lineup of veteran actors like this, it's never going to be unwatchable.",
+      "The trouble is everything else. Reviews have mostly been rough, and the big complaints are that it leans on every gangster cliche in the book and doesn't make its conspiracy feel convincing or new. It also sounds stiff, more like a TV movie from the '90s than something fresh, and at two hours that's a long sit.",
+      "If you're a JFK conspiracy buff or a big Travolta fan, you might want to catch it on streaming eventually. I wouldn't pay theater prices for it."
+    ],
+    bottomLine: "A good cast stuck in a tired, unconvincing conspiracy movie. Wait for streaming if you want it at all.",
+    scores: { rt: '32%', metacritic: '38', audience: '68%' },
+    boxOffice: '$715K opening weekend'
+  },
+  {
+    id: 'vrushakarma',
+    title: 'Vrushakarma',
+    status: '#14 at the box office',
+    poster: 'https://image.tmdb.org/t/p/w500/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg',
+    tmdbId: 1395627,
+    director: 'Karthik Varma Dandu',
+    cast: ['Naga Chaitanya', 'Meenakshi Chaudhary', 'Jayaram', 'Sparsh Shrivastava'],
+    mpaa: 'Not Rated',
+    runtime: '2h 50m',
+    genres: ['Adventure', 'Fantasy', 'Thriller'],
+    color: 'linear-gradient(135deg, #1b0f05 0%, #7a3e12 55%, #e0a84a 100%)',
+    rating: 3,
+    headline: "A Telugu treasure-hunt thriller about an ancient prophecy, with a great villain and a second half that loses some steam.",
+    review: [
+      "Vrushakarma is a big Telugu-language adventure that opened here and in India last weekend. If you like Indian action spectacle, it's the new one to know about this month. It's in Telugu with subtitles and playing on a few hundred screens.",
+      "Naga Chaitanya plays a treasure hunter who teams up with a couple of archaeologists to decode 5,000-year-old cave carvings. The carvings turn out to point to a dark prophecy and a disaster on the way, and they have to race to figure it out before it arrives. Think adventure movie mixed with mythology and a good dose of the supernatural.",
+      "The first half is where it really works. The setup is intriguing, the world-building is ambitious, and the sound design gets a lot of credit. The breakout seems to be Sparsh Shrivastava as the villain, who by most accounts is genuinely frightening, along with a strong turn from the young Kiara Khanna.",
+      "It doesn't hold together as well after the interval. The second half is weaker, and some of the effects, including shots that look AI-generated, haven't gone over well. It's also close to three hours long, which is normal for this kind of film but still a lot if you're not used to it.",
+      "If you enjoy Indian mythological adventures and don't mind a long night, it's worth a look. If you're new to Telugu cinema, I'd start somewhere else."
+    ],
+    bottomLine: "An ambitious mythological thriller with a strong first half and a scary villain, but it doesn't stick the landing.",
+    scores: { rt: '50%', audience: '50%' },
+    boxOffice: '$864K opening weekend'
+  },
+  {
+    id: 'zero-ad-the-birth-of-christ',
+    title: 'Zero A.D.: The Birth of Christ',
+    status: 'Opens Fri., Dec. 11',
+    poster: 'https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg',
+    tmdbId: 1408207,
+    director: 'Alejandro Monteverde',
+    cast: ['Deva Cassel', 'Jamie Ward', 'Jim Caviezel', 'Sam Worthington', 'Ben Mendelsohn', 'Gael García Bernal', 'David Harewood'],
+    studio: 'Angel Studios',
+    mpaa: 'PG-13',
+    runtime: '1h 55m',
+    genres: ['Drama', 'Thriller'],
+    color: 'linear-gradient(135deg, #1a1033 0%, #5d3a1a 55%, #d4a24c 100%)',
+    rating: 2.5,
+    headline: "Mary and Joseph on the run from Herod, played as a thriller instead of a Christmas pageant. The idea's better than the reviews so far.",
+    review: [
+      "Every December brings a Nativity movie, and most of them look like a church play with a bigger budget. Zero A.D. is going for something else. Alejandro Monteverde, who made Sound of Freedom, pitches the Christmas story as a chase, with a newborn and a lot of danger closing in. I'll give it credit for trying.",
+      "The setup is the part most Christmas cards leave out. King Herod hears that a new king has been born in Bethlehem and orders the baby boys there killed, so Mary and Joseph have to get their child out. Deva Cassel plays Mary and Jamie Ward is Joseph. Jim Caviezel, who famously played Jesus, crosses over to the other side as Herod.",
+      "The cast is the main draw for me. Ben Mendelsohn has built a whole career on being unsettling, Sam Worthington and Gael García Bernal are in there too, and that's a much stronger lineup than these films usually get. It was shot in Morocco, so it should look like a real place instead of a backlot, and treating Herod as a genuine threat could make a story everybody knows feel tense again.",
+      "Early reviews are split right down the middle, and I get why. Turning scripture into a thriller is a hard balance. Push the suspense and it can feel cheap. Lean on reverence and the tension goes flat. From what I can tell it doesn't always find that line. It's PG-13 and close to two hours, and given what the story's about, I wouldn't assume it's fine for little kids.",
+      "If you want a faith film this season with more grit than usual, this is the one opening this weekend. If you're not already drawn to the subject, I doubt it'll win you over."
+    ],
+    bottomLine: "A darker, more grown-up take on the Christmas story with a strong cast. It's a coin flip whether it lands.",
+    scores: { rt: '50%' },
+    boxOffice: 'Opens Dec. 11'
+  },
+  {
     id: 'violent-night-2',
     title: 'Violent Night 2',
-    status: 'Opens Fri., Dec. 4',
+    status: '#3 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg',
     tmdbId: 1078446,
     director: 'Tommy Wirkola',
@@ -31,13 +212,13 @@ var MOVIES = [
       "If you want a gory holiday action comedy for a night out with friends, it'll probably do the job. Just know it's a hard R and very much not one for the kids, no matter how much Santa is on the poster."
     ],
     bottomLine: 'More blood, more Harbour, less surprise. Fine if the first one was your thing.',
-    scores: { rt: '42%', metacritic: '48' },
-    boxOffice: 'Opens Dec. 4 (projected $10-12M opening weekend)'
+    scores: { rt: '42%', metacritic: '45', cinemascore: 'B+', audience: '81%' },
+    boxOffice: '$7.6M opening weekend'
   },
   {
     id: 'behemoth',
     title: 'Behemoth!',
-    status: 'Opens Fri., Dec. 4',
+    status: '#9 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg',
     tmdbId: 1452168,
     director: 'Tony Gilroy',
@@ -57,13 +238,13 @@ var MOVIES = [
       "If you like character pieces and you're a Pascal fan, I'd put this near the top of your weekend list. It's a nice counter-programming option next to the holiday action and franchise stuff."
     ],
     bottomLine: 'A thoughtful, music-filled change of pace with Pascal in a role that actually stretches him.',
-    scores: { rt: '79%', metacritic: '73' },
-    boxOffice: 'Opens Dec. 4'
+    scores: { rt: '77%', metacritic: '71', cinemascore: 'B+', audience: '85%' },
+    boxOffice: '$2.7M opening weekend'
   },
   {
     id: 'the-further-mis-adventures-of-cliff-booth',
     title: 'The Further Mis-Adventures of Cliff Booth',
-    status: '#8 at the box office',
+    status: '#12 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg',
     tmdbId: 1457866,
     director: 'David Fincher',
@@ -83,13 +264,13 @@ var MOVIES = [
       "If you have an IMAX nearby and you loved the first movie, it's worth seeing big while you can, since it's only there for a couple of weeks. Everyone else can wait a few weeks for it to hit Netflix on Dec. 23."
     ],
     bottomLine: 'Not the dream team-up it sounds like, but Pitt makes it a good hang.',
-    scores: { rt: '78%', metacritic: '68', audience: '91%' },
-    boxOffice: '$4.1M total after 1 week (IMAX only)'
+    scores: { rt: '77%', metacritic: '68', audience: '91%' },
+    boxOffice: '$6.3M total after 2 weeks'
   },
   {
     id: 'paper-tiger',
     title: 'Paper Tiger',
-    status: '#9 at the box office',
+    status: '#19 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg',
     tmdbId: 1381273,
     director: 'James Gray',
@@ -110,7 +291,8 @@ var MOVIES = [
     ],
     bottomLine: "A tense, grown-up crime story that rewards patience. Not for anyone wanting a shoot-'em-up.",
     scores: { rt: '87%', metacritic: '81', cinemascore: 'C+', audience: '69%' },
-    boxOffice: '$3.9M total after 3 weeks'
+    boxOffice: '$5.3M total after 4 weeks',
+    archived: true
   },
   {
     id: 'focker-in-law',
@@ -136,12 +318,12 @@ var MOVIES = [
     ],
     bottomLine: "A tired reunion with one bright new face. Fine for a family outing, easy to skip otherwise.",
     scores: { rt: '37%', metacritic: '40', cinemascore: 'B+', audience: '86%' },
-    boxOffice: '$38.7M total after 1 week ($25.6M Thanksgiving weekend)'
+    boxOffice: '$54.2M total after 2 weeks'
   },
   {
     id: 'hexed',
     title: 'Hexed',
-    status: '#3 at the box office',
+    status: '#4 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg',
     tmdbId: 1538497,
     director: 'Jason Hand and Fawn Veerasunthorn',
@@ -162,12 +344,12 @@ var MOVIES = [
     ],
     bottomLine: "Pretty, pleasant and a little familiar. A safe family matinee that won't stay with you long.",
     scores: { rt: '68%', metacritic: '56', cinemascore: 'A-', audience: '89%' },
-    boxOffice: '$32.0M total after 1 week ($20.1M Thanksgiving weekend)'
+    boxOffice: '$41.7M total after 2 weeks'
   },
   {
     id: 'club-kid',
     title: 'Club Kid',
-    status: '#16 at the box office',
+    status: '#13 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg',
     tmdbId: 1585239,
     director: 'Jordan Firstman',
@@ -188,12 +370,12 @@ var MOVIES = [
     ],
     bottomLine: "Funny, big-hearted and full of life. A familiar story told like nobody's told it before.",
     scores: { rt: '98%', metacritic: '81', audience: '97%' },
-    boxOffice: '$5.1M total after 4 weeks'
+    boxOffice: '$8.3M total after 5 weeks'
   },
   {
     id: 'hershey',
     title: 'Hershey',
-    status: '#7 at the box office',
+    status: '#11 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg',
     tmdbId: 1461490,
     director: 'Mark Waters',
@@ -214,7 +396,7 @@ var MOVIES = [
     ],
     bottomLine: "Sweet, harmless and hollow. A nice-looking ad for a candy bar more than a real movie.",
     scores: { rt: '22%', metacritic: '35', cinemascore: 'A', audience: '93%' },
-    boxOffice: '$7.0M total after 1 week'
+    boxOffice: '$10.1M total after 2 weeks'
   },
   {
     id: 'the-hunger-games-sunrise-on-the-reaping',
@@ -239,14 +421,14 @@ var MOVIES = [
       "If you're a fan, you're going and you'll probably have a great time. If the last prequel left you cold, this one's better. Just get a good seat and go easy on the soda."
     ],
     bottomLine: "A strong lead and real tension in a prequel that's more satisfying than necessary. Fans will eat it up.",
-    scores: { rt: '67%', metacritic: '55', cinemascore: 'A-', audience: '94%' },
-    boxOffice: '$231.2M total after 2 weeks',
+    scores: { rt: '66%', metacritic: '55', cinemascore: 'A-', audience: '94%' },
+    boxOffice: '$268.2M total after 3 weeks',
     archived: false
   },
   {
     id: 'i-play-rocky',
     title: 'I Play Rocky',
-    status: '#5 at the box office',
+    status: '#8 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg',
     tmdbId: 1286656,
     director: 'Peter Farrelly',
@@ -266,14 +448,14 @@ var MOVIES = [
       "Who cares, honestly. It's a big-hearted, feel-good story with a star-making performance in the middle of it. If you love the original, or you just like seeing somebody bet everything on themselves and win, go."
     ],
     bottomLine: "Corny in the best way and carried by a terrific lead. You'll walk out wanting to punch a side of beef.",
-    scores: { rt: '89%', metacritic: '68', cinemascore: 'A+', audience: '98%' },
-    boxOffice: '$22.8M total after 4 weeks',
+    scores: { rt: '87%', metacritic: '68', cinemascore: 'A+', audience: '98%' },
+    boxOffice: '$28.2M total after 5 weeks',
     archived: false
   },
   {
     id: 'ebenezer',
     title: 'Ebenezer',
-    status: '#4 at the box office',
+    status: '#7 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg',
     tmdbId: 1567605,
     director: 'Ti West',
@@ -294,7 +476,7 @@ var MOVIES = [
     ],
     bottomLine: "A moody, oddball Scrooge with great ghosts and a shaky heart. Fun to look at, harder to love.",
     scores: { rt: '55%', metacritic: '46', cinemascore: 'A-', audience: '90%' },
-    boxOffice: '$47.7M total after 3 weeks',
+    boxOffice: '$54.4M total after 4 weeks',
     archived: false
   },
   {
@@ -381,7 +563,7 @@ var MOVIES = [
   {
     id: 'the-cat-in-the-hat',
     title: 'The Cat in the Hat',
-    status: '#6 at the box office',
+    status: '#10 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg',
     tmdbId: 1117898,
     director: 'Erica Rivinoja and Alessandro Carloni',
@@ -401,8 +583,8 @@ var MOVIES = [
       "Kids are going to have a great time. Families are giving it top marks, and honestly, that's who it's for. If you're a parent, you'll get a few laughs and a decent nap's worth of color and noise. If you're an adult going alone, I'm not sure why you're here."
     ],
     bottomLine: "A fun, frantic family outing that's better than you feared, just way busier than it needs to be.",
-    scores: { rt: '49%', metacritic: '46', cinemascore: 'A', audience: '88%' },
-    boxOffice: '$55.8M total after 4 weeks',
+    scores: { rt: '51%', metacritic: '45', cinemascore: 'A', audience: '88%' },
+    boxOffice: '$58.1M total after 5 weeks',
     archived: false
   },
   {
@@ -462,7 +644,7 @@ var MOVIES = [
   {
     id: 'godzilla-minus-zero',
     title: 'Godzilla Minus Zero',
-    status: '#11 at the box office',
+    status: '#20 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg',
     tmdbId: 1381071,
     director: 'Takashi Yamazaki',
@@ -483,13 +665,13 @@ var MOVIES = [
     ],
     bottomLine: "A huge, scary, heartfelt monster movie that only slips a little in the home stretch.",
     scores: { rt: '91%', metacritic: '74', cinemascore: 'A', audience: '96%' },
-    boxOffice: '$57.9M total after 4 weeks',
-    archived: false
+    boxOffice: '$58.8M total after 5 weeks',
+    archived: true
   },
   {
     id: 'wild-horse-nine',
     title: 'Wild Horse Nine',
-    status: '#10 at the box office',
+    status: '#17 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg',
     tmdbId: 891621,
     director: 'Martin McDonagh',
@@ -510,13 +692,13 @@ var MOVIES = [
     ],
     bottomLine: "Sharp, nasty and sad in the way only McDonagh does it, with Malkovich at his best.",
     scores: { rt: '93%', metacritic: '77', audience: '92%' },
-    boxOffice: '$20.8M total after 4 weeks',
-    archived: false
+    boxOffice: '$22.0M total after 5 weeks',
+    archived: true
   },
   {
     id: 'ramayana-rise-of-a-legend',
     title: 'Ramayana: Rise of a Legend',
-    status: '#13 at the box office',
+    status: '#24 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/cK6xaYrb498y2rmMRSZmRKaCXKL.jpg',
     tmdbId: 656908,
     director: 'Nitesh Tiwari',
@@ -537,8 +719,8 @@ var MOVIES = [
     ],
     bottomLine: "Gorgeous and huge, but long and strangely cold for a story this full of feeling.",
     scores: { rt: '78%', metacritic: '58', audience: '93%' },
-    boxOffice: '$31.4M total after 4 weeks',
-    archived: false
+    boxOffice: '$32.0M total after 5 weeks',
+    archived: true
   },
   {
     id: 'the-only-living-pickpocket-in-new-york',
@@ -570,7 +752,7 @@ var MOVIES = [
   {
     id: 'wildwood',
     title: 'Wildwood',
-    status: '#12 at the box office',
+    status: '#21 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg',
     tmdbId: 791523,
     director: 'Travis Knight',
@@ -591,8 +773,8 @@ var MOVIES = [
     ],
     bottomLine: "A handmade fantasy epic that's a little long and absolutely worth it.",
     scores: { rt: '97%', metacritic: '87', cinemascore: 'A', audience: '97%' },
-    boxOffice: '$55.0M total after 6 weeks',
-    archived: false
+    boxOffice: '$55.9M total after 7 weeks',
+    archived: true
   },
   {
     id: 'wicker',
@@ -1109,7 +1291,7 @@ var MOVIES = [
   {
     id: 'spider-man-brand-new-day',
     title: 'Spider-Man: Brand New Day',
-    status: '#3 at the box office',
+    status: '#6 at the box office',
     poster: 'https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg',
     tmdbId: 969681,
     director: 'Destin Daniel Cretton',
@@ -1130,13 +1312,13 @@ var MOVIES = [
     ],
     bottomLine: "A grown-up, heartfelt Spider-Man that's a bit overstuffed but worth every minute.",
     scores: { rt: '90%', audience: '97%' },
-    boxOffice: '$944.4M domestic after 8 weeks',
-    archived: true
+    boxOffice: '$964.1M domestic after 19 weeks (extended cut in theaters since Dec. 4)',
+    archived: false
   },
   {
     id: 'the-odyssey',
     title: 'The Odyssey',
-    status: '#17 at the box office',
+    status: 'Opens Fri., Dec. 11',
     poster: 'https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg',
     tmdbId: 1368337,
     director: 'Christopher Nolan',
@@ -1157,8 +1339,8 @@ var MOVIES = [
     ],
     bottomLine: "A massive, moving epic. See it on the biggest screen you can find, and hit the restroom first.",
     scores: { rt: '94%', metacritic: '88', cinemascore: 'A', audience: '96%' },
-    boxOffice: '$624.9M domestic after 14 weeks',
-    archived: true
+    boxOffice: '$625.6M domestic. IMAX and wide re-release opens Dec. 11',
+    archived: false
   },
   {
     id: 'coyote-vs-acme',
