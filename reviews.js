@@ -3,11 +3,217 @@
 // Posters come from the TMDB image CDN (image.tmdb.org). TMDB's terms ask for attribution somewhere on the site.
 
 var SITE = {
-  updated: 'December 11, 2026',
-  boxOfficeWeekend: 'Dec. 4-6'
+  updated: 'December 19, 2026',
+  boxOfficeWeekend: 'Dec. 18-20'
 };
 
 var MOVIES = [
+  {
+    id: 'avengers-doomsday',
+    title: 'Avengers: Doomsday',
+    status: 'Opened Fri., Dec. 18',
+    poster: 'https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg',
+    tmdbId: 1003596,
+    director: 'Anthony and Joe Russo',
+    cast: ['Robert Downey Jr.', 'Chris Hemsworth', 'Pedro Pascal', 'Vanessa Kirby', 'Anthony Mackie', 'Sebastian Stan', 'Florence Pugh', 'Paul Rudd', 'Letitia Wright', 'Tom Hiddleston'],
+    studio: 'Marvel Studios / Walt Disney Studios',
+    mpaa: 'PG-13',
+    runtime: '2h 30m',
+    genres: ['Action', 'Superhero', 'Sci-Fi'],
+    color: 'linear-gradient(135deg, #050a05 0%, #1f3d22 50%, #7fb069 100%)',
+    rating: 2.5,
+    headline: "Robert Downey Jr. comes back to Marvel in a mask, and he might be the best thing in a very crowded movie.",
+    review: [
+      "Marvel went all in on this one. The Russo brothers are back directing, Robert Downey Jr. is back too, only now he's playing the villain, and the cast list is so long it reads like a phone book. It just broke the record for Thursday previews, so clearly a lot of people were ready for it. Whether it's actually good is a different story.",
+      "Here's the setup. Doctor Doom, played by Downey, kicks off a collapse of the multiverse, and worlds start crashing into each other. To stop it, the Avengers have to team up with the Fantastic Four and the X-Men, pulling heroes together from three different universes. That's about as much as you need to know going in, and honestly it's about as much as I'd want to know.",
+      "Downey is the reason to go. Even buried under a mask, he's apparently genuinely menacing, and it's a kick to see him use all that charisma for the bad guy. The movie is also darker than most Marvel outings, and the ending sets up the next chapter in a way that a lot of fans are going to be talking about for a year.",
+      "The problem is everything in between. The response from critics has been rough, the worst for any Marvel movie so far, and the complaints all line up. There are way too many characters, most of them don't get much to do, the plot jumps around, and the fight scenes are hard to follow. A lot of it seems to exist to bring old faces back and set up the sequel rather than tell its own story.",
+      "Audiences are a lot kinder than critics, so if you're a die-hard who's seen every movie and show, you'll probably have a decent time just seeing who turns up. If you drifted away from Marvel a few years ago, I don't think this is the one that pulls you back. Also note it isn't playing in IMAX here for its first few weeks."
+    ],
+    bottomLine: "A great villain stuck in an overstuffed movie that's more setup than payoff, so it's mostly for the faithful.",
+    scores: { rt: '40%', metacritic: '38', cinemascore: 'B', audience: '84%' },
+    boxOffice: 'Opened Dec. 18 with $180M on opening day, including a record $75M from Thursday previews'
+  },
+  {
+    id: 'dune-part-three',
+    title: 'Dune: Part Three',
+    status: 'Opened Fri., Dec. 18',
+    poster: 'https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg',
+    tmdbId: 1170608,
+    director: 'Denis Villeneuve',
+    cast: ['Timothée Chalamet', 'Zendaya', 'Florence Pugh', 'Rebecca Ferguson', 'Jason Momoa', 'Anya Taylor-Joy', 'Robert Pattinson', 'Javier Bardem', 'Charlotte Rampling'],
+    studio: 'Warner Bros.',
+    mpaa: 'PG-13',
+    runtime: '2h 30m',
+    genres: ['Sci-Fi', 'Adventure'],
+    color: 'linear-gradient(135deg, #1a0f05 0%, #8a4b17 50%, #f2c46d 100%)',
+    rating: 3.5,
+    headline: "Paul Atreides finally has the whole universe in his hands, and Villeneuve wants you to feel how bad that is.",
+    review: [
+      "This is the big one. Denis Villeneuve wraps up his Dune trilogy, this time adapting Dune Messiah, and it landed in theaters the same day as the new Avengers. If you've been along for the first two, you were always going to see this, so the real question is how much to expect from it.",
+      "Years have passed since the end of the last movie. Paul, played again by Timothée Chalamet, is now emperor, and his holy war has swept across the known universe and left billions dead. He's pulled back from the world while the people around him start plotting. Chani, played by Zendaya, has turned against him, and the Bene Gesserit, the Spacing Guild and his own wife Irulan, played by Florence Pugh, are working on ways to bring him down.",
+      "What I like about where this one is headed is that it doesn't pretend Paul is a hero anymore. That was the whole point of the books, and from everything I've read, Villeneuve leans all the way into it. It's darker and more thoughtful than a typical blockbuster finale, but it still has those huge, jaw-on-the-floor set pieces this series is known for. Chalamet gets to play something much colder this time, and that's a smart turn for the character.",
+      "The trade-off is pace. This is a talkier, more political movie than the last one, with a lot of scheming in rooms, and some people feel it never quite builds up the forward momentum the earlier films had. If you were mainly in it for sandworm battles, you'll get some, but the movie is more interested in what Paul has become than in giving you a victory lap.",
+      "If you're invested in this story, go, and go big. It has the IMAX screens to itself for the next few weeks, and that's how this series was made to be seen. Newcomers should catch up on the first two before even thinking about it."
+    ],
+    bottomLine: "A gloomier, more grown-up ending to the trilogy that still delivers the spectacle, even if it moves slower than the last one.",
+    scores: { rt: '77%', metacritic: '67', audience: '90%' },
+    boxOffice: 'Opened Dec. 18 with $40M on opening day, including $20M from Thursday previews'
+  },
+  {
+    id: 'clarissa',
+    title: 'Clarissa',
+    status: 'Opened Fri., Dec. 18',
+    poster: 'https://image.tmdb.org/t/p/w500/nQefxlLdKtbyG5BG4buMB4khvhL.jpg',
+    tmdbId: 1630464,
+    director: 'Arie Esiri and Chuko Esiri',
+    cast: ['Sophie Okonedo', 'David Oyelowo', 'Ayo Edebiri', 'India Amarteifio', 'Toheeb Jimoh', 'Nikki Amuka-Bird', 'Jude Akuwudike', 'Danny Sapani'],
+    studio: 'Neon',
+    mpaa: 'R',
+    runtime: '2h 7m',
+    genres: ['Drama'],
+    color: 'linear-gradient(135deg, #2a1206 0%, #9c4a1a 50%, #f5c26b 100%)',
+    rating: 4,
+    headline: "Mrs Dalloway moves to modern-day Lagos, and Sophie Okonedo makes it feel like it was always meant to be there.",
+    review: [
+      "I'll admit a Virginia Woolf adaptation isn't usually what I'd pick for a December night at the movies, but this one has me curious. Twin brothers Arie and Chuko Esiri took Mrs Dalloway and set it in present-day Nigeria, and critics have been close to unanimous in loving it. It played Cannes and the New York Film Festival before getting here.",
+      "Sophie Okonedo plays Clarissa, a wealthy society woman in Lagos who's getting ready to throw a party at her home. Over the course of the day, people from her past start turning up, including old friends and a former lover played by David Oyelowo, and she finds herself looking back at who she used to be. India Amarteifio plays the younger Clarissa, and Ayo Edebiri shows up as her friend Sally in the earlier years.",
+      "Okonedo is one of those actors who's been great for decades without ever getting quite enough credit, so it's nice to see a movie built entirely around her. The cast around her is strong all the way down, and by all accounts it looks gorgeous. It was shot on 35mm, which suits it. Moving the story to Lagos isn't a gimmick, either. It gives the class stuff and the memories a whole new weight.",
+      "It's a slow, reflective movie that's more about mood and memory than plot. Not a lot happens in the traditional sense, and at a little over two hours, some people are going to get antsy. If you never connected with the book, I'm not sure this changes your mind on the material.",
+      "Right now it's only playing a one-week run in New York and L.A., with a wider release coming Jan. 22. If you're in one of those cities and like thoughtful, grown-up dramas, it's worth the trip. Everyone else, keep it on your radar for next month."
+    ],
+    bottomLine: "A beautiful, thoughtful update of a classic, carried by a lead performance from an actor who deserves more parts like this.",
+    scores: { rt: '89%', metacritic: '83' },
+    boxOffice: 'Opened Dec. 18 in limited release (one week in New York and L.A.), wider release Jan. 22'
+  },
+  {
+    id: 'its-a-wonderful-life',
+    title: "It's a Wonderful Life",
+    status: 'Opened Fri., Dec. 18',
+    poster: 'https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg',
+    tmdbId: 1585,
+    director: 'Frank Capra',
+    cast: ['James Stewart', 'Donna Reed', 'Lionel Barrymore', 'Thomas Mitchell', 'Henry Travers', 'Beulah Bondi'],
+    mpaa: 'PG',
+    runtime: '2h 9m',
+    genres: ['Drama', 'Fantasy', 'Family'],
+    color: 'linear-gradient(135deg, #0f1a2e 0%, #3d5a80 55%, #f5e6c8 100%)',
+    rating: 5,
+    headline: "Eighty years later, George Bailey still gets me, and seeing Bedford Falls on a big screen beats seeing it on a TV in the corner.",
+    review: [
+      "Most of us have seen this one more times than we can count, usually on TV with the family half paying attention. It's turning 80 this year, and it's back in theaters for the anniversary in a restored version. I can't think of a better excuse to finally watch it the way it was meant to be seen.",
+      "If somehow you've never caught it, James Stewart plays George Bailey, a guy from a small town who keeps putting his big dreams on hold to help everybody else. On one awful Christmas Eve, with everything going wrong, he decides the world would be better off without him. Heaven sends a mild-mannered angel named Clarence to show him otherwise.",
+      "Stewart is incredible in this. People remember the warm and fuzzy parts, but he goes to some genuinely dark places, and that's what makes the ending hit so hard. Donna Reed is lovely, and Lionel Barrymore's Mr. Potter is still one of the great movie villains, a miser so cold you want to boo at the screen. Frank Capra knew exactly how to make a crowd feel something.",
+      "If I'm picking at it, the first half takes its sweet time getting through George's younger years, and the sentiment is laid on thick. But that's sort of the point. This is a movie that wants you to cry, and it's earned the right.",
+      "Go with whoever you watch it with every December, or take someone who's never seen it. Fun fact, it actually lost money when it first came out. Time sorted that out."
+    ],
+    bottomLine: "Still the holiday movie to beat, and a theater is the best place to see it.",
+    scores: { rt: '97%', metacritic: '89', audience: '95%' },
+    boxOffice: 'About $3.3M in its original 1946-47 run. 80th-anniversary re-release opened Dec. 18'
+  },
+  {
+    id: 'la-gradiva',
+    title: 'La Gradiva',
+    status: 'Opened Fri., Dec. 18',
+    poster: 'https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg',
+    tmdbId: 1154730,
+    director: 'Marine Atlan',
+    cast: ['Colas Quignard', 'Suzanne Gerin', 'Mitia Capellier-Audat', 'Antonia Buresi'],
+    studio: '1-2 Special',
+    mpaa: 'Not Rated',
+    runtime: '2h 25m',
+    genres: ['Drama'],
+    color: 'linear-gradient(135deg, #1e1a17 0%, #6b4a32 55%, #e8d2b0 100%)',
+    rating: 4.5,
+    headline: "A French class trip to Pompeii turns into one of the most acclaimed debuts of the year, and it earns every bit of the hype.",
+    review: [
+      "This one has been building buzz since it won the top prize in the Critics' Week section at Cannes back in May. It's the first feature from Marine Atlan, who started out as a cinematographer, and it finally opened here this weekend in a handful of theaters, in French with subtitles.",
+      "A group of high school seniors from France heads to Pompeii on a school trip right before graduation. Their teacher is doing her best to get them to care about the ruins, but the kids are mostly wrapped up in each other, with crushes, rivalries and the usual end-of-school anxiety about what comes next. The story centers on three of them, Toni, James and Suzanne, and things between them get more tangled the longer they're there.",
+      "From everything I've read, the big draw is how real these kids feel. The cast is mostly newcomers, and the performances are loose and natural in a way that makes it feel like you're eavesdropping. Atlan's background shows, too. The film looks gorgeous, and the idea of putting all that teenage heat right next to a city that got buried in ash is a pretty brilliant setting.",
+      "It is long, though. Two hours and twenty-five minutes for a coming-of-age story is a big ask, and even people who loved it admit some scenes could have gone. It's also slow and moody on purpose, so if you need a plot that moves, this could test you.",
+      "If you like foreign films, or movies that really get what it feels like to be 17, this is one to seek out. Go in rested and patient and I think it'll stick with you."
+    ],
+    bottomLine: "Beautiful, raw and a little too long, it's a debut that announces a real filmmaker.",
+    scores: { rt: '96%', metacritic: '95' },
+    boxOffice: 'Opened Dec. 18 in limited release'
+  },
+  {
+    id: 'tutu',
+    title: 'Tutu',
+    status: 'Opened Fri., Dec. 18',
+    poster: 'https://image.tmdb.org/t/p/w500/tAKSVQcntHHEpwoE1hsmuQxelQe.jpg',
+    tmdbId: 1616135,
+    director: 'Sam Pollard',
+    cast: ['Desmond Tutu'],
+    studio: 'Freestyle Releasing',
+    mpaa: 'Not Rated',
+    runtime: '1h 41m',
+    genres: ['Documentary', 'Biography'],
+    color: 'linear-gradient(135deg, #1a1a1a 0%, #4a4a2a 55%, #c8d84a 100%)',
+    rating: 4,
+    headline: "A warm, sturdy portrait of Desmond Tutu, and the man himself is so good company that the plain packaging hardly matters.",
+    review: [
+      "I'll be honest, I knew Desmond Tutu mostly as the smiling archbishop from the news, the guy with the giggle who won the Nobel Peace Prize. This documentary from Sam Pollard, who's made a career out of telling civil rights history well, fills in a lot of what I didn't know. It played the Berlin festival back in February and opened in a few theaters this weekend.",
+      "The setup is straightforward. Using archival footage, much of it never shown before, plus interviews with people who knew him, the film follows Tutu from his early days in the church to becoming one of the loudest voices against apartheid in South Africa. It spends real time on his faith and on the idea of forgiveness that drove so much of what he did, which is the part that interested me most.",
+      "What comes through is how much of a person he was, not just a symbol. He's funny, stubborn and a little bit of a showman, and that warmth jumps right off the screen. Pollard seems smart enough to mostly get out of the way and let Tutu carry it, and the old footage of the struggle itself is powerful stuff.",
+      "If you're looking for a documentary that breaks the mold, this isn't it. It's built the way a lot of these are, talking heads and archive clips in a pretty traditional line, and there were stretches where I wished it took a few more risks. But when your subject is this magnetic, playing it safe isn't the worst sin.",
+      "This is a good one for anybody who likes history, or who wants something hopeful at the end of a rough year. It's in limited release, so it may be easier to find later on, but it's worth tracking down."
+    ],
+    bottomLine: "Not a daring documentary, but a moving one, because Tutu himself is impossible not to love.",
+    scores: { rt: '100%', metacritic: '79' },
+    boxOffice: 'Opened Dec. 18 in limited release'
+  },
+  {
+    id: 'accident',
+    title: 'Accident',
+    status: 'Opened Fri., Dec. 18',
+    poster: 'https://image.tmdb.org/t/p/w500/gttNRLWBDJXwOdoNCKQFgxSGUh8.jpg',
+    tmdbId: 74544,
+    director: 'Joseph Losey',
+    cast: ['Dirk Bogarde', 'Stanley Baker', 'Jacqueline Sassard', 'Michael York', 'Vivien Merchant', 'Delphine Seyrig', 'Alexander Knox'],
+    studio: 'Rialto Pictures',
+    mpaa: 'Not Rated',
+    runtime: '1h 45m',
+    genres: ['Drama'],
+    color: 'linear-gradient(135deg, #111111 0%, #3b3b3b 55%, #f2c230 100%)',
+    rating: 3.5,
+    headline: "A chilly 1967 drama about Oxford professors behaving badly, written by Harold Pinter and back in a sharp new restoration.",
+    review: [
+      "This is a deep cut. Joseph Losey's Accident came out in 1967, won a jury prize at Cannes, and then mostly got forgotten by everyone except film buffs. Rialto has put out a new 4K restoration, and it's playing in a few theaters starting this weekend. If you like older British movies, that's a rare chance.",
+      "It opens with a car crash outside a country house at night, then jumps back to show how everyone got there. Dirk Bogarde plays a married Oxford philosophy tutor in a comfortable rut. Stanley Baker is his more successful colleague, and Michael York is a young student. All three men end up circling the same girl, a quiet Austrian student played by Jacqueline Sassard, and the movie watches what that does to them.",
+      "Harold Pinter wrote the script, and you can tell. Nobody says what they mean, the pauses do a lot of the talking, and there's a quiet nastiness under all the polite English chat. Bogarde is terrific as a man whose good manners are hiding something ugly, and the sunny Oxford setting makes the whole thing feel even creepier.",
+      "It's not for everybody. It's slow and cool to the touch, and there's not much to like about most of these people. The way it treats the young woman at the center, more as an object everyone wants than a person, can feel dated, even if that's partly the point. Some of it is going to read as stuffy to modern eyes.",
+      "If you're into Pinter, Bogarde or 1960s art-house film, this is worth the trip, and a clean restoration on a big screen is the way to do it. Casual moviegoers will probably be happier waiting for it to show up on a streaming service."
+    ],
+    bottomLine: "Elegant, icy and very Pinter, a fine rediscovery for classic film fans more than a crowd-pleaser.",
+    scores: { rt: '76%', audience: '71%' },
+    boxOffice: 'About $17K in its original 1967 US run. New 4K restoration opened Dec. 18 in limited release'
+  },
+  {
+    id: 'the-watcher',
+    title: 'The Watcher',
+    status: 'Opened Fri., Dec. 18',
+    poster: 'https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg',
+    tmdbId: 1692422,
+    director: 'Michele Fiascaris',
+    cast: ["Dudley O'Shaughnessy", 'Jessie Mei Li', 'Iris Law', 'Kate Dickie', 'Youssef Kerkour', 'Lorenzo Richelmy'],
+    mpaa: 'Not Rated',
+    runtime: '1h 47m',
+    genres: ['Thriller', 'Mystery'],
+    color: 'linear-gradient(135deg, #05070d 0%, #1b2a44 50%, #c0743a 100%)',
+    rating: 3.5,
+    headline: "A London photographer who secretly snaps strangers finds out someone's been watching him back.",
+    review: [
+      "This is a small British thriller that slipped into a handful of theaters this weekend without much noise. It played festivals overseas under the title Rain Catcher, and it's the feature debut from director Michele Fiascaris. There isn't a lot written about it yet, but what's out there is encouraging.",
+      "Dudley O'Shaughnessy plays Miles, an underground photographer in a rainy, after-dark London who takes unflattering, morbid pictures of strangers who have no idea they're being photographed. He sells some of them and posts the rest anonymously online under the name Rain Catcher. Then he starts noticing the same mysterious woman showing up in his shots, looking right at him, and things get unnerving fast. Jessie Mei Li and Kate Dickie are in the cast too.",
+      "I love a premise that turns the tables on a creep, and this one is a neat idea. The early word is that it looks great, all wet streets and neon at night, and that the moody electronic score does a lot of the heavy lifting. For a first feature, it sounds like Fiascaris keeps the twists coming and handles them with real confidence.",
+      "The catch is that people who watch a lot of thrillers may see where it's going before it gets there. It's also a lower-budget genre movie, so go in expecting atmosphere and tension rather than big set pieces.",
+      "If you like stylish little mystery thrillers and can find it playing near you, it's a solid pick for a rainy night. If it's not showing anywhere close, I'd keep an eye out for it at home."
+    ],
+    bottomLine: "A moody, good-looking stalker thriller with a clever hook, even if the ending might not catch you off guard.",
+    scores: {},
+    boxOffice: 'Opened Dec. 18 in limited release'
+  },
   {
     id: 'project-hail-mary',
     title: 'Project Hail Mary',
@@ -32,7 +238,8 @@ var MOVIES = [
     ],
     bottomLine: "Smart, funny and big-hearted sci-fi, and the re-release is the best way to see it.",
     scores: { rt: '95%', audience: '95%' },
-    boxOffice: '$344.1M domestic in its original run. Re-release opens Dec. 11'
+    boxOffice: '$344.1M domestic in its original run. Re-release opens Dec. 11',
+    archived: true
   },
   {
     id: 'elsinore',
@@ -58,7 +265,8 @@ var MOVIES = [
     ],
     bottomLine: "A moving true story with a lead performance that's getting a lot of awards talk, and for good reason.",
     scores: { rt: '85%', metacritic: '75', audience: '94%' },
-    boxOffice: '$2.1M total after 3 weeks (expands wide Dec. 11)'
+    boxOffice: '$2.1M total after 3 weeks (expands wide Dec. 11)',
+    archived: true
   },
   {
     id: 'the-debut',
@@ -84,7 +292,8 @@ var MOVIES = [
     ],
     bottomLine: "A sharp, funny little movie about stage fever with two great actors at the top of their game.",
     scores: { rt: '90%', metacritic: '79' },
-    boxOffice: 'Opens Dec. 11 in select theaters, nationwide Dec. 24'
+    boxOffice: 'Opens Dec. 11 in select theaters, nationwide Dec. 24',
+    archived: true
   },
   {
     id: 'george-michael-the-faith-tour',
@@ -110,7 +319,8 @@ var MOVIES = [
     ],
     bottomLine: "A gorgeous time capsule of a pop star at his peak. Fans should see it on a big screen.",
     scores: { rt: '100%' },
-    boxOffice: 'Opens Dec. 11'
+    boxOffice: 'Opens Dec. 11',
+    archived: true
   },
   {
     id: 'november-1963',
@@ -136,7 +346,8 @@ var MOVIES = [
     ],
     bottomLine: "A good cast stuck in a tired, unconvincing conspiracy movie. Wait for streaming if you want it at all.",
     scores: { rt: '32%', metacritic: '38', audience: '68%' },
-    boxOffice: '$715K opening weekend'
+    boxOffice: '$715K opening weekend',
+    archived: true
   },
   {
     id: 'vrushakarma',
@@ -161,7 +372,8 @@ var MOVIES = [
     ],
     bottomLine: "An ambitious mythological thriller with a strong first half and a scary villain, but it doesn't stick the landing.",
     scores: { rt: '50%', audience: '50%' },
-    boxOffice: '$864K opening weekend'
+    boxOffice: '$864K opening weekend',
+    archived: true
   },
   {
     id: 'zero-ad-the-birth-of-christ',
@@ -187,7 +399,8 @@ var MOVIES = [
     ],
     bottomLine: "A darker, more grown-up take on the Christmas story with a strong cast. It's a coin flip whether it lands.",
     scores: { rt: '50%' },
-    boxOffice: 'Opens Dec. 11'
+    boxOffice: 'Opens Dec. 11',
+    archived: true
   },
   {
     id: 'violent-night-2',
@@ -213,7 +426,8 @@ var MOVIES = [
     ],
     bottomLine: 'More blood, more Harbour, less surprise. Fine if the first one was your thing.',
     scores: { rt: '42%', metacritic: '45', cinemascore: 'B+', audience: '81%' },
-    boxOffice: '$7.6M opening weekend'
+    boxOffice: '$7.6M opening weekend',
+    archived: true
   },
   {
     id: 'behemoth',
@@ -239,7 +453,8 @@ var MOVIES = [
     ],
     bottomLine: 'A thoughtful, music-filled change of pace with Pascal in a role that actually stretches him.',
     scores: { rt: '77%', metacritic: '71', cinemascore: 'B+', audience: '85%' },
-    boxOffice: '$2.7M opening weekend'
+    boxOffice: '$2.7M opening weekend',
+    archived: true
   },
   {
     id: 'the-further-mis-adventures-of-cliff-booth',
@@ -265,7 +480,8 @@ var MOVIES = [
     ],
     bottomLine: 'Not the dream team-up it sounds like, but Pitt makes it a good hang.',
     scores: { rt: '77%', metacritic: '68', audience: '91%' },
-    boxOffice: '$6.3M total after 2 weeks'
+    boxOffice: '$6.3M total after 2 weeks',
+    archived: true
   },
   {
     id: 'paper-tiger',
@@ -318,7 +534,8 @@ var MOVIES = [
     ],
     bottomLine: "A tired reunion with one bright new face. Fine for a family outing, easy to skip otherwise.",
     scores: { rt: '37%', metacritic: '40', cinemascore: 'B+', audience: '86%' },
-    boxOffice: '$54.2M total after 2 weeks'
+    boxOffice: '$54.2M total after 2 weeks',
+    archived: true
   },
   {
     id: 'hexed',
@@ -344,7 +561,8 @@ var MOVIES = [
     ],
     bottomLine: "Pretty, pleasant and a little familiar. A safe family matinee that won't stay with you long.",
     scores: { rt: '68%', metacritic: '56', cinemascore: 'A-', audience: '89%' },
-    boxOffice: '$41.7M total after 2 weeks'
+    boxOffice: '$41.7M total after 2 weeks',
+    archived: true
   },
   {
     id: 'club-kid',
@@ -370,7 +588,8 @@ var MOVIES = [
     ],
     bottomLine: "Funny, big-hearted and full of life. A familiar story told like nobody's told it before.",
     scores: { rt: '98%', metacritic: '81', audience: '97%' },
-    boxOffice: '$8.3M total after 5 weeks'
+    boxOffice: '$8.3M total after 5 weeks',
+    archived: true
   },
   {
     id: 'hershey',
@@ -396,7 +615,8 @@ var MOVIES = [
     ],
     bottomLine: "Sweet, harmless and hollow. A nice-looking ad for a candy bar more than a real movie.",
     scores: { rt: '22%', metacritic: '35', cinemascore: 'A', audience: '93%' },
-    boxOffice: '$10.1M total after 2 weeks'
+    boxOffice: '$10.1M total after 2 weeks',
+    archived: true
   },
   {
     id: 'the-hunger-games-sunrise-on-the-reaping',
@@ -423,7 +643,7 @@ var MOVIES = [
     bottomLine: "A strong lead and real tension in a prequel that's more satisfying than necessary. Fans will eat it up.",
     scores: { rt: '66%', metacritic: '55', cinemascore: 'A-', audience: '94%' },
     boxOffice: '$268.2M total after 3 weeks',
-    archived: false
+    archived: true
   },
   {
     id: 'i-play-rocky',
@@ -450,7 +670,7 @@ var MOVIES = [
     bottomLine: "Corny in the best way and carried by a terrific lead. You'll walk out wanting to punch a side of beef.",
     scores: { rt: '87%', metacritic: '68', cinemascore: 'A+', audience: '98%' },
     boxOffice: '$28.2M total after 5 weeks',
-    archived: false
+    archived: true
   },
   {
     id: 'ebenezer',
@@ -477,7 +697,7 @@ var MOVIES = [
     bottomLine: "A moody, oddball Scrooge with great ghosts and a shaky heart. Fun to look at, harder to love.",
     scores: { rt: '55%', metacritic: '46', cinemascore: 'A-', audience: '90%' },
     boxOffice: '$54.4M total after 4 weeks',
-    archived: false
+    archived: true
   },
   {
     id: 'how-to-rob-a-bank',
@@ -585,7 +805,7 @@ var MOVIES = [
     bottomLine: "A fun, frantic family outing that's better than you feared, just way busier than it needs to be.",
     scores: { rt: '51%', metacritic: '45', cinemascore: 'A', audience: '88%' },
     boxOffice: '$58.1M total after 5 weeks',
-    archived: false
+    archived: true
   },
   {
     id: 'drummer-boy',
@@ -1313,7 +1533,7 @@ var MOVIES = [
     bottomLine: "A grown-up, heartfelt Spider-Man that's a bit overstuffed but worth every minute.",
     scores: { rt: '90%', audience: '97%' },
     boxOffice: '$964.1M domestic after 19 weeks (extended cut in theaters since Dec. 4)',
-    archived: false
+    archived: true
   },
   {
     id: 'the-odyssey',
@@ -1340,7 +1560,7 @@ var MOVIES = [
     bottomLine: "A massive, moving epic. See it on the biggest screen you can find, and hit the restroom first.",
     scores: { rt: '94%', metacritic: '88', cinemascore: 'A', audience: '96%' },
     boxOffice: '$625.6M domestic. IMAX and wide re-release opens Dec. 11',
-    archived: false
+    archived: true
   },
   {
     id: 'coyote-vs-acme',
